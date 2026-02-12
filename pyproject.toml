@@ -20,6 +20,7 @@ packages = ["unfazed_checkpointer"]
 
 [dependency-groups]
 dev = [
+    "asyncmy>=0.2.11",
     "ipython>=9.10.0",
     "mypy>=1.15.0",
     "pytest>=8.3.4",
